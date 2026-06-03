@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TikTok Popup</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #fff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.popup {
+  background: #1a1a1a;
+  border-radius: 24px;
+  width: 100%;
+  max-width: 340px;
+  padding: 36px 28px 0;
+  text-align: center;
+  border: 1px solid #2a2a2a;
+  overflow: hidden;
+}
+
+/* TikTok icon */
+.tt-icon {
+  width: 56px; height: 56px;
+  margin: 0 auto 20px;
+}
+.tt-icon svg { width: 100%; height: 100%; }
+
+/* title */
+.popup-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -.4px;
+  margin-bottom: 14px;
+}
+
+/* body text */
+.popup-text {
+  font-size: 15px;
+  color: #aaa;
+  line-height: 1.65;
+  margin-bottom: 12px;
+}
+
+/* program label */
+.program-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: .2px;
+  margin-bottom: 10px;
+}
+
+/* blinking arrow */
+.arrow-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+.arrow-down {
+  animation: blink-down 1s ease-in-out infinite;
+}
+@keyframes blink-down {
+  0%   { transform: translateY(0);   opacity: 1; }
+  50%  { transform: translateY(8px); opacity: 0.3; }
+  100% { transform: translateY(0);   opacity: 1; }
+}
+
+/* divider */
+.divider { height: 1px; background: #2a2a2a; }
+
+/* buttons */
+.btn-claim {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  background: none;
+  border: none;
+  font-size: 17px;
+  font-weight: 800;
+  color: #fe2c55;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  letter-spacing: -.2px;
+  transition: background .15s;
+}
+.btn-claim:hover { background: rgba(254,44,85,.07); }
+.btn-claim:active { background: rgba(254,44,85,.14); }
+
+.btn-later {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  background: none;
+  border: none;
+  border-top: 1px solid #2a2a2a;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: background .15s;
+}
+.btn-later:hover { background: #222; }
+.btn-later:active { background: #2a2a2a; }
+</style>
+</head>
+<body>
+
+<div class="popup">
+
+  <!-- TikTok icon -->
+  <div class="tt-icon">
+    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- TikTok logo shape -->
+      <path d="M34.2 4h-6.5v27.2c0 3.1-2.5 5.6-5.6 5.6s-5.6-2.5-5.6-5.6 2.5-5.6 5.6-5.6c.5 0 1 .07 1.5.18V19.1c-.5-.06-1-.09-1.5-.09-6.6 0-12 5.4-12 12s5.4 12 12 12 12-5.4 12-12V18.6c2.3 1.65 5.1 2.62 8.1 2.62V14.7c-4.5 0-8.1-4.8-8-10.7z" fill="white"/>
+      <path d="M36.7 14.7v6.5c-3 0-5.8-.97-8.1-2.62V31c0 6.6-5.4 12-12 12s-12-5.4-12-12 5.4-12 12-12c.5 0 1 .03 1.5.09v6.68c-.5-.11-1-.18-1.5-.18-3.1 0-5.6 2.5-5.6 5.6s2.5 5.6 5.6 5.6 5.6-2.5 5.6-5.6V4h6.5c-.1 5.9 3.5 10.7 8 10.7z" fill="#fe2c55" opacity=".9"/>
+    </svg>
+  </div>
+
+  <div class="popup-title">Tu recompensa:</div>
+
+  <div class="popup-text">
+    Hemos reservado la recompensa del Programa MBA asociada a tu cuenta. Si no la reclamas hoy, podría ser otorgada a otro usuario.
+  </div>
+
+  <div class="program-label">Programa de afiliados de TikTok</div>
+
+  <div class="arrow-wrap">
+    <svg class="arrow-down" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 4v16M5 14l7 7 7-7" stroke="#fe2c55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <div class="divider"></div>
+  <button class="btn-claim">Reclamar recompensa</button>
+
+  <div class="divider"></div>
+  <button class="btn-later">Más tarde</button>
+
+</div>
+
+</body>
+</html>
